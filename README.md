@@ -1,2 +1,2 @@
-# TP1-Test-GITHUB-Desktop
-Repo for testing GITHUB-Desktop
+# TP1-Test-GIT-BASH-Desktop
+Repo for testing GITBASH-Desktop
